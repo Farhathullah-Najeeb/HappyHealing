@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF8F4;
+}
+::-webkit-scrollbar-thumb {
+  background: #4A7C6F;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #396056;
+}
+
+/* Diagonal clip path for the Services section header background */
+.clip-diagonal {
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+}
+
+/* Custom base font setup */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #FAF8F4;
+  color: #1C1B29;
+}
+.font-serif-heading {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Global scroll margin top offset for sticky navbar */
+section {
+  scroll-margin-top: 80px;
+}
+
+/* Morphing organic shapes animation keyframes */
+@keyframes morph {
+  0% {
+    border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  }
+  34% {
+    border-radius: 70% 30% 50% 50% / 30% 60% 40% 70%;
+  }
+  67% {
+    border-radius: 50% 60% 30% 70% / 60% 40% 70% 30%;
+  }
+  100% {
+    border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  }
+}
